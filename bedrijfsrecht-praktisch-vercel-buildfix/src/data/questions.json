@@ -1,0 +1,57 @@
+{
+  "chapters": [
+    {
+      "id": 3,
+      "number": 3,
+      "title": "Hoofdstuk 3"
+    },
+    {
+      "id": 4,
+      "number": 4,
+      "title": "Hoofdstuk 4"
+    },
+    {
+      "id": 5,
+      "number": 5,
+      "title": "Hoofdstuk 5"
+    },
+    {
+      "id": 6,
+      "number": 6,
+      "title": "Hoofdstuk 6"
+    },
+    {
+      "id": 7,
+      "number": 7,
+      "title": "Hoofdstuk 7"
+    }
+  ],
+  "questions": [
+    {
+      "id": 3001,
+      "chapterId": 3,
+      "text": "Een overeenkomst komt tot stand door:",
+      "options": {
+        "A": "aanbod en aanvaarding",
+        "B": "levering en betaling",
+        "C": "inschrijving en publicatie",
+        "D": "verzuim en ingebrekestelling"
+      },
+      "correct": "A",
+      "explanation": "Hoofdregel: aanbod + aanvaarding."
+    },
+    {
+      "id": 6001,
+      "chapterId": 6,
+      "text": "Welke schuldeiser heeft een ‘feitelijk voorrecht’ doordat hij een goed onder zich mag houden tot betaling?",
+      "options": {
+        "A": "Schuldeiser met eigendomsvoorbehoud",
+        "B": "Schuldeiser met retentierecht",
+        "C": "Schuldeiser met hypotheek",
+        "D": "Concurrente schuldeiser"
+      },
+      "correct": "B",
+      "explanation": "Retentierecht: het goed onder je houden tot je betaald bent."
+    }
+  ]
+}
